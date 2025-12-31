@@ -1,0 +1,31 @@
+{
+    "name": "r5dy1n/straico-php",
+    "description": "PHP SDK for Straico API - Unified generative AI platform",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["straico", "ai", "api", "sdk", "openai", "generative-ai"],
+    "authors": [
+        {
+            "name": "Raymond Yan"
+        }
+    ],
+    "require": {
+        "php": "^7.4 || ^8.0",
+        "guzzlehttp/guzzle": "^7.0"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^9.0 || ^10.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Straico\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Straico\\Tests\\": "tests/"
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
